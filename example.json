@@ -1,0 +1,26 @@
+{
+  "request": {
+    "objective_bps": 9900,
+    "future_requests": 1000,
+    "intervals": [
+      {
+        "requests": 1000,
+        "failed": 7
+      },
+      {
+        "requests": 3000,
+        "failed": 13
+      }
+    ]
+  },
+  "result": {
+    "observed_requests": 4000,
+    "observed_errors": 20,
+    "observed_allowed_errors": 40,
+    "observed_remaining_errors": 20,
+    "projected_requests": 5000,
+    "projected_errors": 25,
+    "projected_allowed_errors": 50,
+    "projected_remaining_errors": 25
+  }
+}
